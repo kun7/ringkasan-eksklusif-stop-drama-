@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Summary: Stop drama silaturahim</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,700;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --navy: #1A1A2E;
+    --red: #E94560;
+    --teal: #2A9D8F;
+    --amber: #E9A030;
+    --soft: #FDFBF7;
+    --text: #2C2C2C;
+    --muted: #666;
+    --border: #EEEAE5;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--soft);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: var(--text);
+    line-height: 1.6;
+  }
+
+  /* HEADER SECTION */
+  header {
+    background: var(--navy);
+    padding: 60px 24px;
+    text-align: center;
+    color: #fff;
+  }
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    margin-bottom: 12px;
+  }
+  header p {
+    font-size: 14px;
+    opacity: 0.8;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+  }
+
+  /* MAIN WRAPPER */
+  .container {
+    max-width: 900px;
+    margin: -40px auto 60px;
+    padding: 0 20px;
+  }
+
+  /* INTERACTIVE NAVIGATION */
+  .modul-nav {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+    margin-bottom: 32px;
+  }
+  .nav-item {
+    background: #fff;
+    padding: 16px;
+    border-radius: 12px;
+    text-align: center;
+    cursor: pointer;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    transition: all 0.3s;
+    border: 2px solid transparent;
+  }
+  .nav-item:hover { transform: translateY(-4px); }
+  .nav-item.active {
+    border-color: var(--red);
+    background: #FEF0F2;
+  }
+  .nav-item h4 { font-size: 12px; font-weight: 700; color: var(--muted); }
+  .nav-item span { font-size: 24px; display: block; margin-bottom: 8px; }
+
+  /* CONTENT AREA */
+  .content-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    min-height: 400px;
+  }
+
+  .modul-content { display: none; animation: fadeIn 0.5s ease forwards; }
+  .modul-content.active { display: block; }
+
+  @keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .badge {
+    display: inline-block;
+    padding: 4px 12px;
+    background: var(--red);
+    color: #fff;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    color: var(--navy);
+    margin-bottom: 20px;
+  }
+
+  .summary-box {
+    background: var(--soft);
+    border-left: 4px solid var(--teal);
+    padding: 20px;
+    margin-bottom: 24px;
+    border-radius: 0 12px 12px 0;
+  }
+
+  .key-points {
+    list-style: none;
+  }
+  .key-points li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 16px;
+    font-size: 15px;
+  }
+  .key-points li::before {
+    content: '✨';
+    position: absolute;
+    left: 0;
+    top: 2px;
+  }
+
+  /* ANALOGY SECTION */
+  .analogy {
+    margin-top: 32px;
+    padding: 24px;
+    background: #F0F7F6;
+    border-radius: 16px;
+    font-style: italic;
+    color: #2D6A4F;
+    font-size: 14px;
+  }
+
+  /* MOBILE RESPONSIVE */
+  @media (max-width: 600px) {
+    .content-card { padding: 24px; }
+    h2 { font-size: 22px; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <p>Ringkasan Eksklusif Ebook</p>
+  <h1>Stop Drama Silaturahim</h1>
+</header>
+
+<div class="container">
+  <div class="modul-nav">
+    <div class="nav-item active" onclick="showModul(1, this)">
+      <span>🌱</span>
+      <h4>Modul 1</h4>
+    </div>
+    <div class="nav-item" onclick="showModul(2, this)">
+      <span>🧠</span>
+      <h4>Modul 2</h4>
+    </div>
+    <div class="nav-item" onclick="showModul(3, this)">
+      <span>💬</span>
+      <h4>Modul 3</h4>
+    </div>
+    <div class="nav-item" onclick="showModul(4, this)">
+      <span>🛡️</span>
+      <h4>Modul 4</h4>
+    </div>
+    <div class="nav-item" onclick="showModul(5, this)">
+      <span>🏗️</span>
+      <h4>Modul 5</h4>
+    </div>
+  </div>
+
+  <div class="content-card">
+    
+    <div id="modul-1" class="modul-content active">
+      <div class="badge">AWARENESS</div>
+      <h2>Mencari Akar yang Hilang</h2>
+      <div class="summary-box">
+        Maaf tanpa validasi hanyalah formalitas. Pelukan tidak akan menyembuhkan jika sumber "bau" masalahnya tidak dibersihkan.
+      </div>
+      <ul class="key-points">
+        <li>Jangan terburu-buru mengejar hasil (cepat baikan) agar tidak canggung.</li>
+        <li>Hentikan kebiasaan menambal plester pada luka yang masih terinfeksi di dalam.</li>
+        <li>Berdamai dimulai dari keberanian menggali akar masalah secara jujur.</li>
+      </ul>
+      <div class="analogy">
+        "Ibarat menyiram parfum di atas sampah; harumnya sesaat, tapi bau busuknya tetap ada jika sampahnya tidak dibuang."
+      </div>
+    </div>
+
+    <div id="modul-2" class="modul-content">
+      <div class="badge">NEUROSCIENCE</div>
+      <h2>Menemani Otak yang Lelah</h2>
+      <div class="summary-box">
+        Saat konflik, Amygdala (satpam otak) mengambil alih. Berhenti menyalahkan diri atas reaksi defensifmu.
+      </div>
+      <ul class="key-points">
+        <li>Pahami bahwa marah/diam adalah cara otak melindungimu dari ancaman.</li>
+        <li>Berikan "jeda mendingin" agar Amygdala berhenti berteriak waspada.</li>
+        <li>Ucapkan terima kasih pada diri sendiri karena sudah mencoba bertahan di situasi sulit.</li>
+      </ul>
+      <div class="analogy">
+        "Ibarat laptop yang overheat; ia butuh waktu mendingin sebelum bisa menjalankan aplikasi berat (logika) kembali."
+      </div>
+    </div>
+
+    <div id="modul-3" class="modul-content">
+      <div class="badge">COMMUNICATION</div>
+      <h2>Kamus Suara Hati</h2>
+      <div class="summary-box">
+        Gunakan I-Statement untuk bicara tanpa memicu pertahanan orang lain. Fokus pada perasaanmu, bukan kesalahan mereka.
+      </div>
+      <ul class="key-points">
+        <li>Ganti "Kamu selalu..." menjadi "Aku merasa...".</li>
+        <li>Sampaikan kejujuran yang rapuh untuk membuka pintu empati lawan bicara.</li>
+        <li>Bicara dari hati adalah jembatan, bukan senjata untuk memenangkan argumen.</li>
+      </ul>
+      <div class="analogy">
+        "Bawa lilin kecil (I-Statement) ke ruangan gelap, jangan obrol besar (tuduhan) agar orang tidak menutup pintu."
+      </div>
+    </div>
+
+    <div id="modul-4" class="modul-content">
+      <div class="badge">HEALING</div>
+      <h2>Memaafkan Tanpa Melupakan</h2>
+      <div class="summary-box">
+        Memaafkan adalah melepaskan dendam di hati. Mengingat adalah cara otak menjaga keamananmu di masa depan.
+      </div>
+      <ul class="key-points">
+        <li>Jangan merasa bersalah jika kamu masih ingat detail kejadian pahitnya.</li>
+        <li>Pisahkan pengampunan emosional dengan kebijakan berinteraksi (boundaries).</li>
+        <li>Memori pahit adalah 'data' yang membuatmu lebih bijaksana di masa depan.</li>
+      </ul>
+      <div class="analogy">
+        "Maafkan penabrak pagarmu, tapi jangan copot pagarnya. Biarkan pagar itu tetap berdiri untuk keamanan rumahmu."
+      </div>
+    </div>
+
+    <div id="modul-5" class="modul-content">
+      <div class="badge">GROWTH</div>
+      <h2>Membangun Fondasi Baru</h2>
+      <div class="summary-box">
+        Baikan tanpa aturan baru adalah bom waktu. Buat kesepakatan konkret agar luka yang sama tidak terulang kembali.
+      </div>
+      <ul class="key-points">
+        <li>Cari solusi spesifik, bukan sekadar janji manis "akan jadi lebih baik".</li>
+        <li>Susun 'protokol darurat' (misal: jeda 10 menit jika nada mulai tinggi).</li>
+        <li>Lakukan evaluasi berkala agar masalah tidak lagi menumpuk di bawah karpet.</li>
+      </ul>
+      <div class="analogy">
+        "Jangan menambal ban bocor tanpa mencabut pakunya. Cabut pakunya, lalu buat pelindung ban yang lebih kuat."
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+  function showModul(index, element) {
+    // Update Nav
+    document.querySelectorAll('.nav-item').forEach(nav => nav.classList.remove('active'));
+    element.classList.add('active');
+
+    // Update Content
+    document.querySelectorAll('.modul-content').forEach(content => content.classList.remove('active'));
+    document.getElementById('modul-' + index).classList.add('active');
+  }
+</script>
+
+</body>
+</html>
